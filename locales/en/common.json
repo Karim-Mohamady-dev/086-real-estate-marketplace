@@ -1,0 +1,172 @@
+{
+  "nav": {
+    "skip": "Skip to content",
+    "browse": "Browse",
+    "how": "How it works",
+    "faq": "FAQ",
+    "language": "Language",
+    "menu": "Menu"
+  },
+  "filters": {
+    "all": "All",
+    "featured": "Featured",
+    "priceAsc": "Price, low to high",
+    "priceDesc": "Price, high to low",
+    "rating": "Highest rated",
+    "price": "Price",
+    "anyPrice": "Any price",
+    "date": "Date",
+    "anyDate": "Any date",
+    "clear": "Clear filters",
+    "saved": "Saved"
+  },
+  "card": {
+    "details": "Details",
+    "addCart": "Add to cart",
+    "save": "Save"
+  },
+  "detail": {
+    "reviewsNote": "sample reviews",
+    "action": "Contact agent",
+    "close": "Close"
+  },
+  "form": {
+    "title": "Contact the agent",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "date": "Preferred date (optional)",
+    "message": "Message",
+    "note": "Saved on this device only. Nothing is sent in this demo.",
+    "submit": "Save message",
+    "errName": "Enter your name.",
+    "errEmail": "Enter a valid email address."
+  },
+  "cart": {
+    "open": "Open cart",
+    "title": "Your cart",
+    "demoNote": "Demo checkout. No payment is taken.",
+    "doneTitle": "Demo order saved",
+    "doneBody": "Your demo order was saved in this browser. No payment was taken.",
+    "continue": "Continue browsing",
+    "empty": "Your cart is empty.",
+    "browse": "Browse the catalogue",
+    "total": "Total",
+    "checkout": "Place demo order",
+    "decrease": "Decrease quantity",
+    "increase": "Increase quantity",
+    "remove": "Remove item"
+  },
+  "faq": {
+    "title": "Questions, answered",
+    "items": [
+      {
+        "q": "Are these real properties?",
+        "a": "No. All listings are sample data for demonstration, and prices are demo values."
+      },
+      {
+        "q": "How do favourites work?",
+        "a": "Tap the heart on any card. Favourites are stored in your browser on this device."
+      },
+      {
+        "q": "What happens when I contact an agent?",
+        "a": "Your message is saved in your browser. No message is sent in this demo."
+      },
+      {
+        "q": "Can I filter by number of bedrooms?",
+        "a": "Yes. Bedroom counts appear on each card and in the listing details."
+      },
+      {
+        "q": "Do listings show rent and sale?",
+        "a": "Yes. The price note on each card states whether the price is monthly rent or a sale price."
+      },
+      {
+        "q": "How do I clear my saved homes?",
+        "a": "Use the saved counter in the filter bar to clear favourites, or clear site data in your browser."
+      }
+    ]
+  },
+  "footer": {
+    "demo": "Demo project. Sample data only.",
+    "privacy": "Privacy policy",
+    "terms": "Terms",
+    "demo404": "Demo 404 page"
+  },
+  "legal": {
+    "privacyBody": "This is a demo project. It stores your language choice, favourites, cart and form entries in your browser only. No personal data is sent to any server.",
+    "termsBody": "This is a demo project with sample listings and demo prices. Nothing on this site is a real offer, a real booking or a real purchase."
+  },
+  "states": {
+    "loading": "Loading listings",
+    "emptyTitle": "No results match your filters",
+    "emptyBody": "Try a different search word, or clear the filters to see the full list again.",
+    "emptyAction": "Clear filters",
+    "saveError": "Saving failed. Your browser storage may be full or unavailable.",
+    "savedNote": "Requests saved on this device:"
+  },
+  "cookie": {
+    "title": "Cookies in this demo",
+    "body": "This demo stores preferences in your browser only. Accept to remember your choices on this device.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "toast": {
+    "addedCart": "Added to cart.",
+    "formSaved": "Saved on this device.",
+    "orderSaved": "Demo order saved."
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "body": "The link you followed is not part of this demo. Go back to the main page to continue browsing.",
+    "back": "Back to the main page"
+  },
+  "brand": {
+    "name": "KeyNest"
+  },
+  "hero": {
+    "badge": "Demo marketplace",
+    "title": "Find a place that feels like home",
+    "subtitle": "Search flats, houses and studios by area, price and rooms. Save favourites and contact the agent from the listing.",
+    "cta": "Search homes",
+    "proof": "Sample listings for demonstration. Prices are demo values and favourites are saved on your device."
+  },
+  "tagline": "A home is more than rooms and a price. It is the street, the light, and the life you build inside it.",
+  "benefits": {
+    "title": "Why this works",
+    "items": [
+      "Filter by what matters",
+      "Favourites that stay saved",
+      "Agents on every listing"
+    ],
+    "descs": [
+      "Price, area, rooms and property type in one place.",
+      "Saved homes are stored in your browser, ready when you come back.",
+      "Each listing shows its agent and a contact form."
+    ]
+  },
+  "how": {
+    "title": "How it works",
+    "steps": [
+      "Search and filter",
+      "Save favourites",
+      "Contact the agent"
+    ],
+    "descs": [
+      "Narrow by price band, type and area.",
+      "Tap the heart to keep a shortlist in your browser.",
+      "Use the form on the listing. It is saved on your device."
+    ]
+  },
+  "listings": {
+    "title": "Homes for sale and rent",
+    "subtitle": "Sample properties. Open a listing for details and the agent contact form.",
+    "searchLabel": "Search listings",
+    "searchPlaceholder": "Search by name, place or keyword",
+    "results": "results"
+  },
+  "final": {
+    "title": "Your next home is in the list",
+    "body": "Filter by price and rooms, save favourites, and contact the agent when you are ready.",
+    "cta": "Search homes"
+  }
+}
